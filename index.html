@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONLY FOR YOUHH 🫀🫴🏻</title><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;600&family=Pacifico&family=Cinzel:wght@600&display=swap" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Poppins',sans-serif;
+  background:radial-gradient(circle at top,#5a3b1f,#2b1a0f);
+  color:#fff;
+  overflow:hidden;
+}
+
+/* LOCK */
+.lock{position:fixed;inset:0;background:#2b1a0f;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:9999}
+.lock input{padding:12px 20px;border-radius:30px;border:none;text-align:center}
+.lock button{margin-top:15px;padding:10px 25px;border-radius:30px;border:none;background:#6b4f2c;color:#fff
+
+}
+@keyframes explode{0%{transform:scale(0);opacity:1}100%{transform:scale(25);opacity:0}}
+
+/* SLIDER */
+.slider{display:flex;height:100vh;width:700vw;transition:transform .8s ease}
+.page{width:100vw;height:100vh;padding:70px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:2}
+.hero{background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.8))}
+
+h1,h2{font-family:'Playfair Display',serif}
+h1{font-size:3rem}
+h2{font-size:2.2rem;margin-bottom:20px}
+p{max-width:850px;line-height:1.9;opacity:.9}
+
+/* MEMORY GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:25px;max-width:900px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px;padding:8px;background:#fff;box-shadow:0 15px 35px rgba(0,0,0,.5)}
+
+/* QUESTION PAGE */
+.options button{display:block;margin:10px auto;padding:12px 30px;border-radius:30px;border:none;background:#6b4f2c;color:#fff;font-size:1rem}
+.answer{margin-top:25px;display:none}
+.answer span:nth-child(1){font-family:'Cinzel',serif;font-size:2.2rem}
+.answer span:nth-child(2){font-family:'Pacifico',cursive;font-size:2.4rem;margin:0 12px}
+.answer span:nth-child(3){font-family:'Poppins',sans-serif;font-size:2rem;letter-spacing:3px}
+
+/* FINAL LETTER PAGE */
+.letter-page{background:url('images/last-bg.jpg') center/cover no-repeat}
+.letter-box{background:#fff;color:#000;padding:35px;border-radius:18px;max-width:850px;box-shadow:0 25px 50px rgba(0,0,0,.5)}
+.letter-box h2{color:#000}
+
+/* FLOATING PARTICLES */
+.floating{
+  position:fixed;
+  bottom:-30px;
+  pointer-events:none;
+  animation:floatUp 10s linear forwards;
+}
+@keyframes floatUp{
+  from{transform:translateY(0);opacity:1}
+  to{transform:translateY(-120vh);opacity:0}
+}
+
+/* NAV */
+.nav{position:fixed;bottom:25px;width:100%;display:flex;justify-content:space-between;padding:0 30px;z-index:5}
+.nav button{background:rgba(0,0,0,.6);border:none;color:#fff;font-size:1.4rem;padding:12px 18px;border-radius:50%}
+
+/* DOTS */
+.dots{position:fixed;bottom:90px;width:100%;display:flex;justify-content:center;gap:10px}
+.dot{width:10px;height:10px;border-radius:50%;background:#8b6a4a}
+.dot.active{background:#fff}
+
+@keyframes typing{from{width:0}to{width:100%}}
+@keyframes blink{50%{border-color:transparent}}
+/* ✅ MOBILE SAFETY FIX */
+html, body{
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+
+/* Prevent page merging on small screens */
+.slider{
+  display:flex;
+  flex-wrap:nowrap;
+}
+
+/* Mobile font scaling */
+@media (max-width: 768px){
+  h1{font-size:2.2rem}
+  h2{font-size:1.8rem}
+  p{font-size:1rem}
+
+  .page{
+    padding:60px 16px;
+  }
+
+  .gallery img{
+    height:180px;
+  }
+}
+</style></head>
+<body><!-- LOCK --><div class="lock" id="lock">
+  <h2>HEYYY BUBUUUUHH MADAMM 🫠🤎</h2>
+  <input id="pass" placeholder="Enter your name">
+  <button onclick="unlock()">Open</button>
+</div><!-- MUSIC --><audio id="bgMusic" autoplay loop>
+  <source src="c:\Users\PC\Downloads\song.mp3" type="audio/mpeg">
+</audio><div class="moon" id="moon"></div><div class="slider" id="slider">  <!-- PAGE 1 -->  <section class="page hero" id="page1">
+    <h1>HAPPIEEE BIRTHHHHDAAYYYYYY</h1>
+    <h2>MAHH GWRLLLLLLL 😭🫀🌷🤎🫶🏻</h2>
+    <p class="typewriter">Swipe /→</p>
+  </section>  <!-- PAGE 2 -->  <section class="page">
+    <h2>HOW I SEE YOU 🤌🏻🫂 </h2>
+    <p>Youuhhh are my calm , my warmth , and my safest place . Youuhhh made my days better . Youhh come , youhh talk , I heal 🌷. This (nouff's) world exists only for you 🫠🤎.</p>
+  </section>  <!-- PAGE 3 -->  <section class="page">
+    <h2>Memories 🫠🌷</h2>
+    <div class="gallery">
+      <img src="images/image.png">
+      <img src="c:\Users\PC\Documents\SHE\image (2).png">
+      <img src="c:\Users\PC\Documents\SHE\image (3).png">
+      <img src="c:\Users\PC\Documents\SHE\IMG-20250201-WA0002.jpg">
+      <img src="c:\Users\PC\Documents\SHE\IMG-20250813-WA0079.jpg">
+      <img src="c:\Users\PC\Documents\SHE\IMG-20250201-WA0004.jpg">
+      <img src="c:\Users\PC\Documents\SHE\Snapchat-1466195387.jpg">
+      <img src="c:\Users\PC\Documents\SHE\Snapchat-16713289 (1).jpg">
+    </div>
+  </section>  <!-- PAGE 4 -->  <section class="page">
+    <h2>FOREVER ♾️🫶🏻</h2>
+    <p>Under this moon , my wish is always you. Today , tomorrow , and always 😁. You're the only person I need forever in my life ♾️🤍. .</p>
+  </section><!-- PAGE 5 QUESTION -->
+
+  <section class="page">
+    <h2>ONE QUESTION 🤌🏻😁</h2>
+    <p>Who means everything to me?</p>
+    <div class="options">
+      <button onclick="selectOption(this)">1.</button>
+      <button onclick="selectOption(this)">2.</button>
+      <button onclick="selectOption(this)">3.</button>
+    </div>
+  </section>  <!-- PAGE 6 LETTER -->  <section class="page letter-page">
+    <div class="letter-box">
+      <h2>FOR MAHH GWRLLLL 🫠❤️</h2>
+      <p>
+        Heyyy nilaaaaaaa , Happiee dayyy thangameeyyyyyyyyyhhhh 🫶🏻😄 , how is it!?? Anyways finally it's your birthday 😁🤍. It's your 20!!! . Ingaa irunth unooda naal ah nee start pann happieee ah iruuu naraya enjoy pannn life la , eppavum namakkk sadness vendaa. Jolly ah irukkalaam , naraya pesalaaam , guilt or regrets irukkaa koodath en mela unakk irukkave koodath . Anaa enkittaa irukra ellaam eppavum irukkumm ❤️ . Neee eppavum polaa pesuuu , and un kitta irunth enakkkk narayaa memories irukkk ellamae priceless nee en kooda iruntha neram ellamee I enjoyed 🫶🏻. Unnaa mari yarkittayummm naa feel pannath illaaa . Naa oru ponn kooda ivloo years irunthurukkenaa ath nee mattum thaa iniyum iruppe unnaa tholla pannuve 😄🫶🏻 . Nee iru pothum , ethavath vitla problem vantha na un friend nn pesu 🤌🏻 enna vitt kodukkatha 🤌🏻😄. Naa un kittaa perusa ethum ketath illaa but enakk nee en kooda eppavum touch la iruntha pothum 🫠 , naa vera ethum ethir pakkala mahh . Un mela enakk onnu eppavumae irukkum (possessive)may be unakk nn oru aal vantha kooda 🥲😄.  Namakulla chinna chinna sanda misunderstanding ellam vanthurukk analum nanum seri neyum seri vittu kooduthath illaa 🥺🫂. Still onnaa tha  irukko ,  iruppoo . Unnaa vera oruthar kooda pakka mudiyath thaa but nee soldra destiny... allahh seri athellam viddd . Innakii day enjoy pannn happiee ahh iruuu Deee 🥺🫀. 20's ah enjoyyy pann just forget everything thangoooo 🤍🤌🏻. Once again (HAPPIEEE BIRTHDAYY MAHH 🌏🫀🤌🏻🫠🌷🤎.
+      </p>
+    </div>
+  </section></div><div class="dots" id="dots"></div>
+<div class="nav"><button onclick="prev()">◀</button><button onclick="next()">▶</button></div><script>
+const correctPassword="NILAA IS YOURS";
+const lock=document.getElementById('lock');
+const music=document.getElementById('bgMusic');
+let fireworkInterval;
+
+function unlock(){
+  if(pass.value.toLowerCase()==correctPassword.toLowerCase()){
+    lock.style.display='none';
+    music.play();
+    startFireworks();
+  }
+
+}
+
+let index=0;const slider=document.getElementById('slider');const pages=6;
+function update(){slider.style.transform=`translateX(-${index*100}vw)`;dots();toggleMoon();}
+function next(){if(index<pages-1){index++;update();}}
+function prev(){if(index>0){index--;update();}}
+
+/* DOTS */
+const dotsDiv=document.getElementById('dots');
+for(let i=0;i<pages;i++){const d=document.createElement('div');d.className='dot';dotsDiv.appendChild(d)}
+function dots(){document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===index))}
+dots();
+
+/* SWIPE + KEYBOARD */
+let startX=0;
+document.addEventListener('touchstart',e=>startX=e.touches[0].clientX);
+document.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-startX;if(dx<-50)next();if(dx>50)prev()});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev()});
+
+/* OPTION SELECTION */
+function selectOption(btn){
+  const all=document.querySelectorAll('.options button');
+  all.forEach((b,i)=>{
+    b.innerHTML='YOUHH!!🫵🏻🤎';
+    if(i===0) b.style.fontFamily="'Cinzel', serif";
+    if(i===1) b.style.fontFamily="'Pacifico', cursive";
+    if(i===2) { b.style.fontFamily="'Poppins', sans-serif"; b.style.letterSpacing='3px'; }
+ });
+}
+/* FLOATING EMOJIS */
+setInterval(()=>{
+  const emojis=['❤️','🌷','🤎','🍂','🫀','🌕'];
+  const f=document.createElement('div');
+  f.className='floating';
+  f.innerText=emojis[Math.floor(Math.random()*emojis.length)];
+  f.style.left=Math.random()*window.innerWidth+'px';
+  f.style.fontSize=(Math.random()*14+16)+'px';
+  document.body.appendChild(f);
+  setTimeout(()=>f.remove(),10000);
+},700);
+</script></body>
+</html>
